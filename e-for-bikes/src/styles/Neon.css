@@ -1,0 +1,186 @@
+body{
+background-image:url("../assets/Background.png");
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+color:white;
+font-family:'Segoe UI', sans-serif;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:#0a0a0a;
+border-bottom:1px solid #00f7ff;
+box-shadow:0 0 10px #00f7ff;
+}
+
+.nav-links a{
+margin-left:20px;
+text-decoration:none;
+color:#00f7ff;
+font-weight:bold;
+}
+
+.nav-links a:hover{
+text-shadow:0 0 10px #00f7ff;
+}
+
+.logo{
+height:35px;
+margin-right:10px;
+}
+
+/* NEON TITLE */
+
+.neon-title{
+color:#00f7ff;
+text-shadow:0 0 15px #00f7ff;
+}
+
+/* CARDS */
+
+.stand-card,
+.bike-card{
+padding:25px;
+margin:20px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 0 20px #00f7ff;
+transition:0.3s;
+}
+
+.stand-card:hover,
+.bike-card:hover{
+transform:scale(1.03);
+box-shadow:0 0 30px #00f7ff;
+}
+
+/* BIKE IMAGE */
+
+.bike-img{
+width:150px;
+margin-bottom:10px;
+}
+
+/* BUTTON */
+
+.neon-btn{
+background:#00f7ff;
+color:black;
+padding:12px 25px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+font-weight:bold;
+margin-top:10px;
+box-shadow:0 0 15px #00f7ff;
+}
+
+.neon-btn:hover{
+box-shadow:0 0 30px #00f7ff;
+transform:scale(1.05);
+}
+
+/* LOGIN CONTAINER */
+
+.login-container{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+/* INPUT */
+
+input{
+width:250px;
+padding:10px;
+margin:8px;
+background:#111;
+border:1px solid #00f7ff;
+color:white;
+border-radius:6px;
+}
+
+/* LOGO */
+
+.logo-large{
+width:120px;
+margin-bottom:20px;
+}
+
+/* GRID */
+
+.grid{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.center{
+text-align:center;
+margin-top:20px;
+}
+
+.link-text{
+margin-top:10px;
+color:#00f7ff;
+cursor:pointer;
+}
+
+/* LOGIN PAGE */
+
+.login-page{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.login-card{
+background:#0f0f0f;
+padding:40px;
+border-radius:15px;
+box-shadow:0 0 30px #00f7ff44;
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.subtitle{
+opacity:0.7;
+margin-bottom:20px;
+}
+
+/* DASHBOARD */
+
+.dashboard{
+text-align:center;
+margin-top:40px;
+}
+
+.dashboard-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+padding:40px;
+}
+
+.dashboard-card{
+background:#111;
+padding:25px;
+border-radius:12px;
+box-shadow:0 0 20px #00f7ff33;
+transition:0.3s;
+}
+
+.dashboard-card:hover{
+transform:translateY(-5px);
+box-shadow:0 0 30px #00f7ff66;
+}
